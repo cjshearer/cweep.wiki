@@ -1,16 +1,19 @@
 ### Schematic
 
-![cweep](https://github.com/user-attachments/assets/ef03d05c-f5cb-4878-8143-b153b7e96af6)
+![cweep](https://github.com/user-attachments/assets/93175371-afd3-4a5e-992b-67b3fb679a46)
 
 ### PCB
 
-![cweep-F_Cu](https://github.com/user-attachments/assets/2090d4e2-3f3c-40de-934b-bc438d648ae2)
+![cweep-F_Cu](https://github.com/user-attachments/assets/2acacbb4-3fb7-4c87-8a3b-99fdd11451e7)
+![cweep-B_Cu](https://github.com/user-attachments/assets/59bc9859-23e0-42a9-bc12-234bab32bd54)
 
 ### 3D
 
-![image](https://github.com/user-attachments/assets/12838771-191e-4807-98d7-0a500454265f)
+![image](https://github.com/user-attachments/assets/97830304-6824-4fde-b3c6-4bff0ad895fe)
 
-![image](https://github.com/user-attachments/assets/03c862e9-76a9-4d78-ac7e-4f69d2b9a411)
+![image](https://github.com/user-attachments/assets/08d26f60-5293-400a-8db6-a099c1b210f5)
 
-![image](https://github.com/user-attachments/assets/019f1173-e050-47f8-b5f8-ad332712b6a1)
+![image](https://github.com/user-attachments/assets/842aa3bc-77ea-46a7-9424-d811fd66559c)
+
+![image](https://github.com/user-attachments/assets/6138324a-51f2-4719-a4b2-fb13cf5bc30f)
 
