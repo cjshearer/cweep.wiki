@@ -9,7 +9,7 @@
 
 ### 3D
 
-<img alt="top" src="https://github.com/user-attachments/assets/4fc40650-b64b-4d59-8e73-ec2571f9aa10" />
+<img alt="top" src="https://github.com/user-attachments/assets/ad2bf327-886d-4391-b54c-7310f12c8472" />
 
 <img alt="bottom" src="https://github.com/user-attachments/assets/c8329a46-f3e5-4f25-a8a2-339172839555" />
 
